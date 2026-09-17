@@ -1,4 +1,0 @@
-Requirements:
-- Python 3
-- mysql-connector-python
-- MYSQL WorkBench 8.0
